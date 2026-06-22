@@ -1,9 +1,8 @@
 const pj = require('../package.json')
-const { resolve } = require('path')
 module.exports = {
   name: `${pj.name}`,
   namespace: `https://github.com/${pj.author}/monkey-${pj.name}`,
   match: ['https://mysite.me/*', 'http://localhost:8864/*'],
-  grant: ['GM_getValue', 'GM_setValue', 'GM_addValueChangeListener'],
-  require: [`file://${resolve(__dirname, '../dist/dev').replaceAll('\\', '/')}/${pj.name}.script.js`],
+  grant: ['GM_xmlhttpRequest'],
+  connect: ['127.0.0.1', 'localhost'],
 }

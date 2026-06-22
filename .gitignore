@@ -27,6 +27,7 @@ node_modules/
 !/dist/store/
 npm-debug.log
 yarn-error.log
+dev-server*.log
 
 ### Windows ###
 # Windows thumbnail cache files

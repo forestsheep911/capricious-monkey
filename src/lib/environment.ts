@@ -1,5 +1,5 @@
 /**
- * 判断运行环境，阻止本地webpack注入的重复js代码执行
+ * 判断当前代码是否运行在 Tampermonkey userscript 环境中
  */
 export const isTampermonkey = () => {
   let tampermonkey = true
